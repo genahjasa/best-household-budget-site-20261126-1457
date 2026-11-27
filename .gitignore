@@ -1,0 +1,13 @@
+# HomeLedger entry — build outputs and local clutter, never the site itself.
+out/
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+# Editor and OS leftovers.
+.vscode/
+.idea/
+*~
+# Local test screenshots and scratch files live outside the entry.
+scratch/
+tmp/
